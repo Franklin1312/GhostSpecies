@@ -4,12 +4,6 @@ An augmented reality mobile app that places life-size 3D models of extinct anima
 
 ---
 
-## Screenshots
-
-> Add screenshots here after first build
-
----
-
 ## Features
 
 - **True AR placement** — 3D models anchored to real-world surfaces via ARCore
@@ -148,12 +142,6 @@ Licensed under [CC Attribution 4.0](http://creativecommons.org/licenses/by/4.0/)
 
 **"Realistic Frog"** by maksroberthut — [skfb.ly/oOFwS](https://skfb.ly/oOFwS)
 Licensed under [CC Attribution 4.0](http://creativecommons.org/licenses/by/4.0/)
-
----
-
-## Contributing
-
-Pull requests are welcome. For major changes, open an issue first.
 
 ---
 

@@ -1,0 +1,15 @@
+Drop your .glb model files in this folder.
+
+Required files:
+  mammoth.glb
+  dodo.glb
+  thylacine.glb
+  sabertooth.glb
+  pigeon.glb
+  great_auk.glb
+  irish_elk.glb
+  quagga.glb
+  rhino.glb
+  toad.glb
+
+See MODELS_NEEDED.md in the project root for download instructions.
