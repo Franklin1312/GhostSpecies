@@ -1,0 +1,39 @@
+apply plugin: "com.android.application"
+
+android {
+    ndkVersion rootProject.ext.ndkVersion
+    compileSdkVersion rootProject.ext.compileSdkVersion
+
+    defaultConfig {
+        applicationId "com.ghostspeciesar"
+        minSdkVersion rootProject.ext.minSdkVersion
+        targetSdkVersion rootProject.ext.targetSdkVersion
+        versionCode 1
+        versionName "1.0"
+    }
+
+    // Critical: don't compress 3D model files
+    aaptOptions {
+        noCompress "glb", "gltf", "obj", "mtl", "bin", "fbx", "hdr", "vrx", "gif"
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile("proguard-android.txt"), "proguard-rules.pro"
+        }
+    }
+}
+
+dependencies {
+    implementation("com.facebook.react:react-android")
+    implementation("com.facebook.react:hermes-android")
+
+    // ARCore — required for ViroReact AR on Android
+    implementation "com.google.ar:core:1.38.0"
+
+    // ViroReact
+    implementation project(':@viro-community_react-viro')
+}
+
+apply from: file("../../node_modules/@react-native/gradle-plugin/react-native-gradle-plugin.gradle")

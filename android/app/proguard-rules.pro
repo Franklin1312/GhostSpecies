@@ -1,0 +1,5 @@
+-keep class com.facebook.react.** { *; }
+-keep class com.viromedia.** { *; }
+-keep class com.google.ar.** { *; }
+-dontwarn com.viromedia.**
+-dontwarn com.google.ar.**

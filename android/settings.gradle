@@ -1,0 +1,20 @@
+pluginManagement {
+    includeBuild("../node_modules/@react-native/gradle-plugin")
+    repositories {
+        google()
+        mavenCentral()
+        gradlePluginPortal()
+    }
+}
+
+rootProject.name = 'GhostSpeciesAR'
+
+// ViroReact native module
+include ':@viro-community_react-viro'
+project(':@viro-community_react-viro').projectDir = new File(
+    rootProject.projectDir,
+    '../node_modules/@viro-community/react-viro/android'
+)
+
+apply from: file("../node_modules/@react-native/gradle-plugin/settings.gradle")
+include ':app'
